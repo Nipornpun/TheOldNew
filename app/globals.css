@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f5f5f4; /* stone-100 */
+  --text: #1c1917; /* stone-800 */
+}
+
+html, body {
+  height: 100%;
+}
+
+/* Smooth scroll to anchors like #gallery */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smooth transitions for interactive elements */
+.button-transition {
+  @apply transition-all duration-300;
+}
